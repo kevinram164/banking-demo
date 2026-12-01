@@ -13,42 +13,42 @@ api-producer:
   imagePullSecrets: *harborPullSecrets
   image:
     repository: npd-harbor.co/banking-demo/api-producer
-    tag: a98e29d
+    tag: 48fee8d
     pullPolicy: Always
 
 auth-service:
   imagePullSecrets: *harborPullSecrets
   image:
     repository: npd-harbor.co/banking-demo/auth-service
-    tag: a98e29d
+    tag: 48fee8d
     pullPolicy: Always
 
 account-service:
   imagePullSecrets: *harborPullSecrets
   image:
     repository: npd-harbor.co/banking-demo/account-service
-    tag: a98e29d
+    tag: 48fee8d
     pullPolicy: Always
 
 transfer-service:
   imagePullSecrets: *harborPullSecrets
   image:
     repository: npd-harbor.co/banking-demo/transfer-service
-    tag: a98e29d
+    tag: 48fee8d
     pullPolicy: Always
 
 notification-service:
   imagePullSecrets: *harborPullSecrets
   image:
     repository: npd-harbor.co/banking-demo/notification-service
-    tag: a98e29d
+    tag: 48fee8d
     pullPolicy: Always
 
 shop-bridge:
   imagePullSecrets: *harborPullSecrets
   image:
     repository: npd-harbor.co/banking-demo/shop-bridge
-    tag: a98e29d
+    tag: 48fee8d
     pullPolicy: Always
 
 frontend:
