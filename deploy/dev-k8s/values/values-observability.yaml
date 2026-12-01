@@ -1,5 +1,5 @@
 # OpenTelemetry cho banking trên dev-k8s
-# App → OTEL Collector (ns observability) → APM Server → Kibana
+# App → OTEL Collector (ns observability) → Elastic APM + Instana TechZone
 #
 # LOG_REQUEST_FLOW=true: rmq_publish / redis_wait / rmq_message_received (+ trace.id).
 # Trace: W3C traceparent qua RMQ headers → APM waterfall producer→consumer.
